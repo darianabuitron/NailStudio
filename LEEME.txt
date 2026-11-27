@@ -1,0 +1,6 @@
+NAILSTUDIO | Python + PyQt5 + SQLite
+1. Extrae el ZIP y abre la carpeta NailStudio en Visual Studio Code.
+2. En la terminal: python -m pip install -r requirements.txt
+3. Ejecuta: python main.py
+4. Abre nailstudio.ui en Qt Designer para editar el diseño. Ctrl+R muestra la vista previa.
+La base nailstudio.db se crea al iniciar. Incluye ocho servicios de ejemplo con precios editables en MXN. No requiere servidor MySQL. Si tienes una base anterior, haz una copia antes de trasladarla a esta carpeta; se conservarán sus registros y no se insertarán servicios de ejemplo automáticamente.
