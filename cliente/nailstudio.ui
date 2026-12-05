@@ -1,0 +1,445 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>NailStudio</class>
+  <widget class="QMainWindow" name="NailStudio">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>820</width>
+        <height>570</height>
+      </rect>
+    </property>
+    <property name="windowTitle">
+      <string>NailStudio | Beauty management</string>
+    </property>
+    <property name="styleSheet">
+      <string>QMainWindow,QWidget#centralwidget {background:#fff4f8;} QWidget {color:#67364d;font-family:Segoe UI;font-size:13px;} QLabel#titulo {font-size:30px;font-weight:700;color:#a43f70;} QLabel#subtitulo {color:#936579;} QFrame#sidebar {background:#f5d7e5;border-radius:14px;} QLabel#brand {font-size:18px;font-weight:bold;color:#a43f70;} QPushButton {background:#b84e80;color:white;border:0;border-radius:8px;padding:9px 14px;font-weight:600;} QPushButton:hover {background:#98365f;} QPushButton[nav="true"] {background:#fff5fa;color:#853b60;text-align:left;} QPushButton[nav="true"]:checked {background:#b84e80;color:white;} QLineEdit,QComboBox,QSpinBox,QDoubleSpinBox,QDateTimeEdit {background:white;border:1px solid #e7b8ce;border-radius:7px;padding:7px;} QTableWidget {background:white;alternate-background-color:#fff4f8;border:1px solid #efc6d9;border-radius:8px;gridline-color:#f5dce7;selection-background-color:#edbad2;selection-color:#67364d;} QHeaderView::section {background:#f4d3e2;color:#793657;padding:8px;border:0;font-weight:bold;} QLabel#section {font-size:21px;font-weight:bold;} QLabel#stats {background:#f6dbe8;border-radius:8px;padding:10px;font-weight:bold;}</string>
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QHBoxLayout" name="root">
+        <property name="spacing">
+          <number>14</number>
+        </property>
+        <item>
+          <widget class="QFrame" name="sidebar">
+            <layout class="QVBoxLayout" name="side">
+              <item>
+                <widget class="QLabel" name="brand">
+                  <property name="text">
+                    <string>NAILSTUDIO ♡</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="navcaption">
+                  <property name="text">
+                    <string>ADMINISTRACIÓN</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="nav0">
+                  <property name="text">
+                    <string>Servicios</string>
+                  </property>
+                  <property name="checkable">
+                    <bool>true</bool>
+                  </property>
+                  <property name="autoExclusive">
+                    <bool>true</bool>
+                  </property>
+                  <property name="checked">
+                    <bool>true</bool>
+                  </property>
+                  <property name="nav" stdset="0">
+                    <bool>true</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="nav1">
+                  <property name="text">
+                    <string>Clientas</string>
+                  </property>
+                  <property name="checkable">
+                    <bool>true</bool>
+                  </property>
+                  <property name="autoExclusive">
+                    <bool>true</bool>
+                  </property>
+                  <property name="checked">
+                    <bool>false</bool>
+                  </property>
+                  <property name="nav" stdset="0">
+                    <bool>true</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="nav2">
+                  <property name="text">
+                    <string>Técnicas</string>
+                  </property>
+                  <property name="checkable">
+                    <bool>true</bool>
+                  </property>
+                  <property name="autoExclusive">
+                    <bool>true</bool>
+                  </property>
+                  <property name="checked">
+                    <bool>false</bool>
+                  </property>
+                  <property name="nav" stdset="0">
+                    <bool>true</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="nav3">
+                  <property name="text">
+                    <string>Citas</string>
+                  </property>
+                  <property name="checkable">
+                    <bool>true</bool>
+                  </property>
+                  <property name="autoExclusive">
+                    <bool>true</bool>
+                  </property>
+                  <property name="checked">
+                    <bool>false</bool>
+                  </property>
+                  <property name="nav" stdset="0">
+                    <bool>true</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="nav4">
+                  <property name="text">
+                    <string>Pagos</string>
+                  </property>
+                  <property name="checkable">
+                    <bool>true</bool>
+                  </property>
+                  <property name="autoExclusive">
+                    <bool>true</bool>
+                  </property>
+                  <property name="checked">
+                    <bool>false</bool>
+                  </property>
+                  <property name="nav" stdset="0">
+                    <bool>true</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="nav5">
+                  <property name="text">
+                    <string>Inventario</string>
+                  </property>
+                  <property name="checkable">
+                    <bool>true</bool>
+                  </property>
+                  <property name="autoExclusive">
+                    <bool>true</bool>
+                  </property>
+                  <property name="checked">
+                    <bool>false</bool>
+                  </property>
+                  <property name="nav" stdset="0">
+                    <bool>true</bool>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <spacer name="space">
+                  <property name="orientation">
+                    <enum>Qt::Vertical</enum>
+                  </property>
+                </spacer>
+              </item>
+              <item>
+                <widget class="QLabel" name="foot">
+                  <property name="text">
+                    <string>Beauty • Studio</string>
+                  </property>
+                </widget>
+              </item>
+            </layout>
+          </widget>
+        </item>
+        <item>
+          <widget class="QWidget" name="mainpanel">
+            <layout class="QVBoxLayout" name="mainlayout">
+              <item>
+                <widget class="QLabel" name="titulo">
+                  <property name="text">
+                    <string>NailStudio ♡</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="subtitulo">
+                  <property name="text">
+                    <string>Tu salón, organizado con estilo.</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="section">
+                  <property name="text">
+                    <string>Catálogo de servicios</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLabel" name="stats">
+                  <property name="text">
+                    <string>8 servicios disponibles · Precios en MXN</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QLineEdit" name="buscar">
+                  <property name="placeholderText">
+                    <string>Buscar en el catálogo…</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QTableWidget" name="tabla">
+                  <property name="alternatingRowColors">
+                    <bool>true</bool>
+                  </property>
+                  <property name="editTriggers">
+                    <set>QAbstractItemView::NoEditTriggers</set>
+                  </property>
+                  <property name="selectionBehavior">
+                    <enum>QAbstractItemView::SelectRows</enum>
+                  </property>
+                  <property name="selectionMode">
+                    <enum>QAbstractItemView::SingleSelection</enum>
+                  </property>
+                  <property name="rowCount">
+                    <number>8</number>
+                  </property>
+                  <property name="columnCount">
+                    <number>4</number>
+                  </property>
+                  <column>
+                    <property name="text">
+                      <string>ID</string>
+                    </property>
+                  </column>
+                  <column>
+                    <property name="text">
+                      <string>Servicio</string>
+                    </property>
+                  </column>
+                  <column>
+                    <property name="text">
+                      <string>Precio (MXN)</string>
+                    </property>
+                  </column>
+                  <column>
+                    <property name="text">
+                      <string>Duración</string>
+                    </property>
+                  </column>
+                  <item row="0" column="0">
+                    <property name="text">
+                      <string>1</string>
+                    </property>
+                  </item>
+                  <item row="0" column="1">
+                    <property name="text">
+                      <string>Manicure clásico</string>
+                    </property>
+                  </item>
+                  <item row="0" column="2">
+                    <property name="text">
+                      <string>$180.00</string>
+                    </property>
+                  </item>
+                  <item row="0" column="3">
+                    <property name="text">
+                      <string>30 min</string>
+                    </property>
+                  </item>
+                  <item row="1" column="0">
+                    <property name="text">
+                      <string>2</string>
+                    </property>
+                  </item>
+                  <item row="1" column="1">
+                    <property name="text">
+                      <string>Gelish</string>
+                    </property>
+                  </item>
+                  <item row="1" column="2">
+                    <property name="text">
+                      <string>$250.00</string>
+                    </property>
+                  </item>
+                  <item row="1" column="3">
+                    <property name="text">
+                      <string>45 min</string>
+                    </property>
+                  </item>
+                  <item row="2" column="0">
+                    <property name="text">
+                      <string>3</string>
+                    </property>
+                  </item>
+                  <item row="2" column="1">
+                    <property name="text">
+                      <string>Uñas acrílicas</string>
+                    </property>
+                  </item>
+                  <item row="2" column="2">
+                    <property name="text">
+                      <string>$450.00</string>
+                    </property>
+                  </item>
+                  <item row="2" column="3">
+                    <property name="text">
+                      <string>90 min</string>
+                    </property>
+                  </item>
+                  <item row="3" column="0">
+                    <property name="text">
+                      <string>4</string>
+                    </property>
+                  </item>
+                  <item row="3" column="1">
+                    <property name="text">
+                      <string>Uñas polygel</string>
+                    </property>
+                  </item>
+                  <item row="3" column="2">
+                    <property name="text">
+                      <string>$500.00</string>
+                    </property>
+                  </item>
+                  <item row="3" column="3">
+                    <property name="text">
+                      <string>90 min</string>
+                    </property>
+                  </item>
+                  <item row="4" column="0">
+                    <property name="text">
+                      <string>5</string>
+                    </property>
+                  </item>
+                  <item row="4" column="1">
+                    <property name="text">
+                      <string>Diseño francés</string>
+                    </property>
+                  </item>
+                  <item row="4" column="2">
+                    <property name="text">
+                      <string>$80.00</string>
+                    </property>
+                  </item>
+                  <item row="4" column="3">
+                    <property name="text">
+                      <string>15 min</string>
+                    </property>
+                  </item>
+                  <item row="5" column="0">
+                    <property name="text">
+                      <string>6</string>
+                    </property>
+                  </item>
+                  <item row="5" column="1">
+                    <property name="text">
+                      <string>Pedicure spa</string>
+                    </property>
+                  </item>
+                  <item row="5" column="2">
+                    <property name="text">
+                      <string>$350.00</string>
+                    </property>
+                  </item>
+                  <item row="5" column="3">
+                    <property name="text">
+                      <string>60 min</string>
+                    </property>
+                  </item>
+                  <item row="6" column="0">
+                    <property name="text">
+                      <string>7</string>
+                    </property>
+                  </item>
+                  <item row="6" column="1">
+                    <property name="text">
+                      <string>Retiro de acrílico</string>
+                    </property>
+                  </item>
+                  <item row="6" column="2">
+                    <property name="text">
+                      <string>$150.00</string>
+                    </property>
+                  </item>
+                  <item row="6" column="3">
+                    <property name="text">
+                      <string>30 min</string>
+                    </property>
+                  </item>
+                  <item row="7" column="0">
+                    <property name="text">
+                      <string>8</string>
+                    </property>
+                  </item>
+                  <item row="7" column="1">
+                    <property name="text">
+                      <string>Retoque de uñas</string>
+                    </property>
+                  </item>
+                  <item row="7" column="2">
+                    <property name="text">
+                      <string>$280.00</string>
+                    </property>
+                  </item>
+                  <item row="7" column="3">
+                    <property name="text">
+                      <string>60 min</string>
+                    </property>
+                  </item>
+                </widget>
+              </item>
+              <item>
+                <layout class="QHBoxLayout" name="actions">
+                  <item>
+                    <widget class="QPushButton" name="agregar">
+                      <property name="text">
+                        <string>+ Nuevo</string>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QPushButton" name="editar">
+                      <property name="text">
+                        <string>Editar</string>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QPushButton" name="eliminar">
+                      <property name="text">
+                        <string>Eliminar</string>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+            </layout>
+          </widget>
+        </item>
+      </layout>
+    </widget>
+  </widget>
+  <resources />
+  <connections />
+</ui>

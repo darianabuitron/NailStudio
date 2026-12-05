@@ -1,49 +1,13 @@
-# 💅 NailStudio
+# NailStudio Rosa V3
+Aplicación de escritorio PyQt5 con servidor HTTP JSON independiente y SQLite. Uso académico local; no publicar el servidor en Internet. No incluye autenticación ni roles.
 
-### Sistema de gestión de un salón de uñas
+## Windows
+1. Abrir terminal en esta carpeta: `python -m pip install -r requirements.txt`.
+2. Ejecutar `iniciar_servidor.bat` y dejar la ventana abierta.
+3. Ejecutar `iniciar_cliente.bat`.
+4. Para pruebas automáticas: `python pruebas/test_integracion.py`.
 
-NailStudio es una aplicación de escritorio diseñada para facilitar la administración de salones de uñas mediante una interfaz intuitiva en tonos rosa pastel.
+La base se crea en servidor/nailstudio.db con ocho servicios iniciales. Para conservar datos V2, respaldar el archivo anterior y copiarlo a servidor/nailstudio.db antes de iniciar. No subir bases con datos personales a GitHub.
 
-## 🌸 Funcionalidades
-
-- Administración de clientas.
-- Registro y control de citas.
-- Catálogo de servicios y precios.
-- Administración del personal.
-- Registro de pagos.
-- Control de inventario.
-
-## 💻 Tecnologías utilizadas
-
-- Python
-- PyQt5
-- Qt Designer
-- SQLite
-- Visual Studio Code
-- Git y GitHub
-
-## ⚙️ Instalación y ejecución
-
-1. Descargar o clonar el repositorio.
-2. Instalar las dependencias:
-
-   pip install -r requirements.txt
-
-3. Ejecutar la aplicación:
-
-   python main.py
-
-## 👥 Integrantes
-
-- Buitrón Monroy Alex Dariana
-- Escorza Jarilo José Luis
-
-## 🏫 Universidad
-
-Universidad Politécnica Metropolitana de Hidalgo.
-
-Ingeniería en Tecnologías de la Información e Innovación Digital.
-
-## 🎀 Estado del proyecto
-
-En desarrollo.
+## API
+Para cada recurso clientas, servicios, tecnicas, citas, pagos, inventario: GET /api/recurso, POST /api/recurso, PUT /api/recurso/id, DELETE /api/recurso/id. POST y PUT reciben JSON con todos los campos no ID del esquema. GET devuelve filas en el orden del esquema. Respuestas 200/201, 400 para datos inválidos, 404 para rutas o registros inexistentes en edición/borrado. GET por ID inexistente devuelve lista vacía.

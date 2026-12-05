@@ -1,0 +1,24 @@
+test_catalogo (__main__.Tests.test_catalogo) ... 127.0.0.1 - - [05/Dec/2026 14:56:53] "GET /api/servicios HTTP/1.1" 200 -
+ok
+test_crud (__main__.Tests.test_crud) ... 127.0.0.1 - - [05/Dec/2026 14:56:53] "POST /api/clientas HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 14:56:53] "PUT /api/clientas/1 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 14:56:53] "GET /api/clientas/1 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 14:56:53] "DELETE /api/clientas/1 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 14:56:53] "GET /api/clientas HTTP/1.1" 200 -
+ok
+test_fk (__main__.Tests.test_fk) ... 127.0.0.1 - - [05/Dec/2026 14:56:54] "POST /api/pagos HTTP/1.1" 400 -
+ok
+test_importe (__main__.Tests.test_importe) ... 127.0.0.1 - - [05/Dec/2026 14:56:54] "POST /api/servicios HTTP/1.1" 400 -
+ok
+test_ruta (__main__.Tests.test_ruta) ... 127.0.0.1 - - [05/Dec/2026 14:56:55] "GET /api/inexistente HTTP/1.1" 404 -
+ok
+test_traslape (__main__.Tests.test_traslape) ... 127.0.0.1 - - [05/Dec/2026 14:56:55] "POST /api/clientas HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 14:56:55] "POST /api/tecnicas HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 14:56:55] "POST /api/citas HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 14:56:55] "POST /api/citas HTTP/1.1" 400 -
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.145s
+
+OK
